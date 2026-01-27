@@ -1,0 +1,14 @@
+{
+  "name": "family-showdown-server",
+  "version": "1.0.0",
+  "description": "Socket.IO server for Family Showdown game",
+  "main": "socket-server.js",
+  "scripts": {
+    "start": "node socket-server.js",
+    "dev": "node socket-server.js"
+  },
+  "dependencies": {
+    "socket.io": "^4.7.4",
+    "nanoid": "^3.3.7"
+  }
+}
